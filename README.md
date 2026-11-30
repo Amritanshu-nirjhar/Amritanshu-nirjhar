@@ -137,9 +137,6 @@ Site for a Bengaluru studio building playable worlds, live in-game shows and VR 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Amritanshu-nirjhar&theme=gruvbox&hide_border=true&ring=fe8019&fire=fe8019&currStreakNum=fabd2f&sideNums=fabd2f&currStreakLabel=fe8019&sideLabels=fe8019&dates=d5c4a1" />
 </p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Amritanshu-nirjhar&bg_color=282828&color=fabd2f&title_color=fe8019&line=fe8019&point=fabd2f&area_color=fe8019&hide_border=true&area=true" />
-</p>
 
 ## 🛰️ Recently shipped
 
