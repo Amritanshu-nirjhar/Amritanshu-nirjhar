@@ -1,4 +1,4 @@
-<img src="assets/banner-enso.svg" width="100%" alt="Amritanshu Nirjhar: I build worlds in the browser" />
+<img src="assets/banner-enso-v2.svg" width="100%" alt="Amritanshu Nirjhar: I build worlds in the browser" />
 
 <div align="center">
 
