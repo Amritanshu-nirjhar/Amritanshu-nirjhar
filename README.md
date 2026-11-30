@@ -1,4 +1,7 @@
-<img src="assets/banner-enso-v2.svg" width="100%" alt="Amritanshu Nirjhar: I build worlds in the browser" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+  <img src="assets/banner-night.svg" width="100%" alt="Amritanshu Nirjhar: I build worlds in the browser" />
+</picture>
 
 <div align="center">
 
