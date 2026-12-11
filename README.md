@@ -147,7 +147,7 @@ Site for a Bengaluru studio building playable worlds, live in-game shows and VR 
 <!--RECENT:START-->
 | pushed | project | what it is |
 |:--|:--|:--|
-| `Dec 06` | **[AirPool](https://github.com/Amritanshu-nirjhar/AirPool)** | AirPool: shared rides from Delhi Airport T3 to Gurugram. MVP site with 3D journey, matching engine, booking demo and waitlist · [live ↗](https://air-pool-eta.vercel.app) |
+| `Dec 10` | **[AirPool](https://github.com/Amritanshu-nirjhar/AirPool)** | AirPool: shared rides from Delhi Airport T3 to Gurugram. MVP site with 3D journey, matching engine, booking demo and waitlist · [live ↗](https://air-pool-eta.vercel.app) |
 | `Nov 26` | **[mirror-city](https://github.com/Amritanshu-nirjhar/mirror-city)** | A 3D digital twin of Sumida, Tokyo, built from open public data, with flood, evacuation, transit and solar simulations · [live ↗](https://mirror-city-delta.vercel.app) |
 | `Nov 25` | **[amritanshu-portfolio](https://github.com/Amritanshu-nirjhar/amritanshu-portfolio)** | My portfolio: projects, hackathon wins and MUN, with a 3D dot-text hero. Next.js + React Three Fiber · [live ↗](https://amritanshu-portfolio-beryl.vercel.app) |
 | `Nov 25` | **[lila-worlds](https://github.com/Amritanshu-nirjhar/lila-worlds)** | Studio site for Lila Worlds, a Bengaluru team building playable worlds for Fortnite, Roblox and Meta Quest. Speak to enter · [live ↗](https://lila-worlds.vercel.app) |
