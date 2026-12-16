@@ -147,11 +147,11 @@ Site for a Bengaluru studio building playable worlds, live in-game shows and VR 
 <!--RECENT:START-->
 | pushed | project | what it is |
 |:--|:--|:--|
+| `Dec 16` | **[amritanshu-portfolio](https://github.com/Amritanshu-nirjhar/amritanshu-portfolio)** | My portfolio: projects, hackathon wins and MUN, with a 3D dot-text hero. Next.js + React Three Fiber · [live ↗](https://amritanshu-portfolio-beryl.vercel.app) |
 | `Dec 13` | **[PrepPulse-by-Quasar](https://github.com/Amritanshu-nirjhar/PrepPulse-by-Quasar)** | Prototype of Website for PrepPulse By Quasar for NST event-101 |
 | `Dec 13` | **[AB-PMJAY-REDESIGN2](https://github.com/Amritanshu-nirjhar/AB-PMJAY-REDESIGN2)** | Redesign concept for the Ayushman Bharat PM-JAY portal: eligibility check, hospital finder, treatment packages and grievances · [live ↗](https://ab-pmjay-redesign-2.vercel.app) |
 | `Dec 13` | **[abandoned-but-not-forgotten](https://github.com/Amritanshu-nirjhar/abandoned-but-not-forgotten)** | Storytelling about NASA's discarded equipment on the Moon and Mars · [live ↗](https://abandoned-but-not-forgotten-neon.vercel.app) |
 | `Dec 13` | **[Pergamon](https://github.com/Amritanshu-nirjhar/Pergamon)** | A scroll-driven 3D library of classic books — browse, open and read 66 public-domain classics in the browser · [live ↗](https://pergamon-beta.vercel.app) |
-| `Dec 13` | **[Odyssey](https://github.com/Amritanshu-nirjhar/Odyssey)** | A scroll-driven 3D journey from Earth to a ray-marched black hole at Sagittarius A*, built with Three.js shaders · [live ↗](https://odyssey-sable-nine.vercel.app) |
 <!--RECENT:END-->
 
 ## 🔒 Classified: mission logs
